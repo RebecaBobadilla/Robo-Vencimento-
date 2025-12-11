@@ -211,7 +211,7 @@ print("Planilha atualizada com sucesso.")
 try:
     outlook = win32.Dispatch("Outlook.Application")
 except Exception as e:
-    print(f"Erro ao inicializar Outlook: {e}. O envio de e-mail será ignorado.")
+    print(f"Erro ao inicializar Outlook: {e}. Envio de e-mail será ignorado.")
     outlook = None
 
 if outlook:
